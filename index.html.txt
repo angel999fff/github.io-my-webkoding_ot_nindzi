@@ -1,0 +1,289 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI & Web Production | Разработка будущего</title>
+</head>
+<body>
+
+    <div class="bg-glow"></div>
+
+    <header class="container">
+        <div class="logo">DEV<span>.AI</span></div>
+        <a href="https://t.me" target="_blank" class="btn-outline">Связаться</a>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <div class="badge">● Доступен для новых проектов</div>
+            <h1>Веб-разработка и внедрение <span class="gradient-text">Искусственного Интеллекта</span> под ключ</h1>
+            <p class="subtitle">Создаю высоконагруженные сайты, умных Telegram-ботов, нейросетевых ассистентов и автоматизирую бизнес-процессы. От идеи до продакшена.</p>
+            <div class="cta-group">
+                <a href="https://t.me" target="_blank" class="btn-primary">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                    Обсудить проект в Telegram
+                </a>
+            </div>
+        </section>
+
+        <section class="services">
+            <h2>Что я делаю</h2>
+            <div class="grid">
+                <div class="card">
+                    <div class="icon">🌐</div>
+                    <h3>Web-разработка</h3>
+                    <p>Лендинги с высокой конверсией, корпоративные порталы, веб-приложения (SPA) и сложные бэкенд-системы.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🧠</div>
+                    <h3>ИИ и Нейросети</h3>
+                    <p>Интеграция ChatGPT/Claude в ваш бизнес, обучение кастомных моделей на ваших данных, генерация контента.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🤖</div>
+                    <h3>Telegram-боты и WebApps</h3>
+                    <p>Умные боты-консультанты, автоворонки, приём платежей и полноценные приложения внутри Telegram.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">⚙️</div>
+                    <h3>Автоматизация и Парсинг</h3>
+                    <p>Сбор данных с любых сайтов, связка CRM-систем по API и устранение рутины с помощью скриптов.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="banner">
+            <h2>Готовы запустить проект?</h2>
+            <p>Напишите мне в Telegram. Бесплатно разберу вашу задачу и предложу оптимальное решение по срокам и бюджету.</p>
+            <a href="https://t.me" target="_blank" class="btn-primary">Написать в Telegram</a>
+        </section>
+    </main>
+
+    <footer class="container">
+        <p>© 2026 DEV.AI Production. Все права защищены.</p>
+    </footer>
+
+    <!-- CSS СТИЛИ ВНИЗУ BODY КАК ТЫ И ПРОСИЛ -->
+    <style>
+        :root {
+            --bg: #09090b;
+            --surface: #121217;
+            --border: rgba(255, 255, 255, 0.08);
+            --text: #f4f4f5;
+            --text-muted: #a1a1aa;
+            --accent: #3b82f6;
+            --accent-2: #8b5cf6;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Фоновое неоновое свечение */
+        .bg-glow {
+            position: fixed;
+            top: -20%;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(59,130,246,0.15) 0%, rgba(139,92,246,0.05) 50%, transparent 70%);
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Шапка */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 20px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+        }
+
+        .logo span {
+            color: var(--accent);
+        }
+
+        /* Кнопки */
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: linear-gradient(135deg, var(--accent), var(--accent-2));
+            color: #fff;
+            text-decoration: none;
+            padding: 16px 32px;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 1.05rem;
+            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: 0 10px 25px -5px rgba(59, 130, 246, 0.4);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 15px 30px -5px rgba(139, 92, 246, 0.5);
+        }
+
+        .btn-outline {
+            color: var(--text);
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 10px;
+            border: 1px solid var(--border);
+            background: rgba(255, 255, 255, 0.03);
+            font-weight: 500;
+            transition: background 0.2s;
+        }
+
+        .btn-outline:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        /* Главный экран (Hero) */
+        .hero {
+            text-align: center;
+            padding: 90px 0 70px;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 6px 14px;
+            border-radius: 20px;
+            background: rgba(34, 197, 94, 0.1);
+            color: #4ade80;
+            font-size: 0.85rem;
+            font-weight: 500;
+            border: 1px solid rgba(34, 197, 94, 0.2);
+            margin-bottom: 24px;
+        }
+
+        h1 {
+            font-size: clamp(2.2rem, 5vw, 3.8rem);
+            line-height: 1.15;
+            font-weight: 800;
+            letter-spacing: -1px;
+            margin-bottom: 24px;
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #60a5fa, #c084fc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .subtitle {
+            color: var(--text-muted);
+            font-size: 1.15rem;
+            max-width: 680px;
+            margin: 0 auto 40px;
+        }
+
+        /* Секция услуг */
+        .services {
+            padding: 60px 0;
+        }
+
+        .services h2 {
+            font-size: 2rem;
+            margin-bottom: 35px;
+            text-align: center;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 30px;
+            border-radius: 16px;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(96, 165, 250, 0.4);
+        }
+
+        .icon {
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* Нижний баннер */
+        .banner {
+            margin: 60px 0;
+            padding: 60px 30px;
+            text-align: center;
+            background: linear-gradient(180deg, var(--surface) 0%, rgba(59, 130, 246, 0.08) 100%);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+        }
+
+        .banner h2 {
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+        }
+
+        .banner p {
+            color: var(--text-muted);
+            max-width: 550px;
+            margin: 0 auto 30px;
+        }
+
+        /* Подвал */
+        footer {
+            text-align: center;
+            padding: 30px 0;
+            border-top: 1px solid var(--border);
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        /* Адаптив под мобилки */
+        @media (max-width: 600px) {
+            .hero { padding: 60px 0 40px; }
+            .btn-primary { width: 100%; justify-content: center; }
+        }
+    </style>
+</body>
+</html>
